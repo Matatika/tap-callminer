@@ -19,7 +19,7 @@ classifiers = [
 license-files = [ "LICENSE" ]
 requires-python = ">=3.10"
 dependencies = [
-    "singer-sdk[msgspec]~=0.54.5",
+    "singer-sdk[msgspec]>=0.54.5,<0.56.0",
     "requests~=2.34.2",
 ]
 
